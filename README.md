@@ -1,76 +1,86 @@
-# Hi there, I'm NONN (NEA NONN) 
+# hey! guys , I'm NONN (NEA NONN) 
 
-<p>
-  <img src="https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square" />
-</p>
-
-
----
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square](https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square](https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square)" />
+\</p>
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-I'm NEA NONN, a Computer Science student at RPITSSR  based in Cambodia 🇰🇭.
-I'm passionate about web development and currently building my skills through real hands-on projects. My experience so far comes from building static websites and frontend projects as part of my learning journey.
+I'm **NEA NONN**, a Computer Science student at **Royal Polytechnic Institute of Techo Sen Siem Reap (RPITSSR)**, based in Cambodia 🇰🇭.
 
-- 🎓 Studying at Royal Polytechnic Institute of Techo Sen Siem Reap (RPITSSR)
-- 💻 Learning HTML, CSS, JavaScript, and React through hands-on static projects
-- 🌱 Expanding into backend development with Node.js, FastAPI & PostgreSQL
+I'm passionate about web development and software engineering. I enjoy learning new technologies, building practical projects, and improving my programming skills through hands-on experience.
+
+- 🎓 Studying Computer Science at RPITSSR
+- 💻 Learning web development through real-world projects
+- 🌱 Exploring Backend Development with Node.js, FastAPI, and PostgreSQL
+- ⚛️ Working with React and modern frontend technologies
 - 🤝 Open to freelance work, internships, and collaborations
+- 🎯 Working toward becoming a professional Full-Stack Developer
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-**📖 Programming  I've Learned**
- 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frontend**
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+**📖 Programming Languages I've Learned**
 
 
-**Backend**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-<P>Node.js i'm just learning for one_month </P>
+\
+
+
+**Frontend Development**
+
+
+
+
+\
+
+
+**Backend Development**
+
+
+\
 
 **Database**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+\
+
+
+**Development Tools**
+
+
+
+\
+
 
 ---
 
-## 📬 Reach Me
+## 🌱 Currently Learning
 
-
-
-## 📊 GitHub Stats
-
-<!-- <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ThyMuoyhak&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThyMuoyhak&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
+- Node.js and Express.js
+- React Development
+- FastAPI with Python
+- RESTful API Development
+- PostgreSQL Database Management
+- Backend Development and System Design
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ThyMuoyhak&color=blue&style=flat-square" alt="Profile views" />
-</p>
+##  My Projects
 
-<p align="center">
-  <i>Building the future of Khmer tech education, one commit at a time 🇰🇭</i>
-</p> -->
+I enjoy building projects to improve my skills and gain practical experience.
+
+You can explore my repositories here:
+
+\<p>   \<a href="[https://github.com/Educat-PC?tab=repositories](https://github.com/Educat-PC?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+##  Reach Me
+
+\<p>   \<a href="[https://web.facebook.com/profile.php?id=100020085093710](https://web.facebook.com/profile.php?id=100020085093710)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://t.me/NEANONN7777](https://t.me/NEANONN7777)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square\&logo=telegram\&logoColor=white)" />   \</a>   \<a href="mailto\:neanonnicloud\@mgail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/nea-nonn-724258357](https://www.linkedin.com/in/nea-nonn-724258357)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/educat-pc1111](https://github.com/educat-pc1111)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
