@@ -22,7 +22,6 @@ I'm passionate about web development and currently building my skills through re
 
 ---
 
-## 🛠️ Tech Stack
 
 **📖 Programming  I've Learned**
  
