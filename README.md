@@ -96,7 +96,7 @@ I'm passionate about web development and software engineering. I enjoy learning 
   <a href="https://www.linkedin.com/in/nea-nonn-724258357">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/educat-pc1111">
+  <a href="https://github.com/Eduact-PC">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
