@@ -1,13 +1,13 @@
-# hey! guys , I'm NONN (NEA NONN) 
+# hey! guys, I'm NONN (NEA NONN)
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square](https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square](https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/🇰🇭-Full--Stack%20Developer-blue?style=flat-square" alt="Full-Stack Developer" />
+  <img src="https://img.shields.io/badge/Founder-Builder%20from%20Cambodia-orange?style=flat-square" alt="Builder from Cambodia" />
+</p>
 
 ---
 
-##  About Me
+## About Me
 
 I'm **NEA NONN**, a Computer Science student at **Royal Polytechnic Institute of Techo Sen Siem Reap (RPITSSR)**, based in Cambodia 🇰🇭.
 
@@ -22,39 +22,49 @@ I'm passionate about web development and software engineering. I enjoy learning 
 
 ---
 
-##  Tech Stack
+## 🛠️ Tech Stack
 
 **📖 Programming Languages I've Learned**
 
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
 **Frontend Development**
 
-
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+</p>
 
 **Backend Development**
 
-
-\
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+</p>
 
 **Database**
 
-\
-
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
 
 **Development Tools**
 
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
 ---
 
@@ -69,18 +79,31 @@ I'm passionate about web development and software engineering. I enjoy learning 
 
 ---
 
-##  My Projects
+## 📊 GitHub Stats
 
-I enjoy building projects to improve my skills and gain practical experience.
-
-You can explore my repositories here:
-
-\<p>   \<a href="[https://github.com/Educat-PC?tab=repositories](https://github.com/Educat-PC?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
-
----
-
-##  Reach Me
-
-\<p>   \<a href="[https://web.facebook.com/profile.php?id=100020085093710](https://web.facebook.com/profile.php?id=100020085093710)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://t.me/NEANONN7777](https://t.me/NEANONN7777)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square\&logo=telegram\&logoColor=white)" />   \</a>   \<a href="mailto\:neanonnicloud\@mgail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/nea-nonn-724258357](https://www.linkedin.com/in/nea-nonn-724258357)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/educat-pc1111](https://github.com/educat-pc1111)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=educat-pc1111&show_icons=true&theme=tokyonight&hide_border=true" alt="NEA NONN's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=educat-pc1111&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
+
+## 📫 Reach Me
+
+<p>
+  <a href="https://web.facebook.com/profile.php?id=100020085093710">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://t.me/NEANONN7777">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:neanonnicloud@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/nea-nonn-724258357">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/educat-pc1111">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
